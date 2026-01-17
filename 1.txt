@@ -17,14 +17,6 @@ const USERS = [
     foto:"https://i.pravatar.cc/150?img=2"
   },
   {
-    nome:"Fox",
-    status:"Ativo",
-    ddn:"01/01/1999",
-    relacoes:[{tipo:"Amigo",nome:"João Silva"}],
-    midias:[{tipo:"video",src:"https://www.w3schools.com/html/mov_bbb.mp4"}],
-    foto:"https://i.pravatar.cc/150?img=2"
-  },
-  {
     nome: "Alexandre Oliveira",
     status: "Ativo",
     ddn: "12/05/1995",
