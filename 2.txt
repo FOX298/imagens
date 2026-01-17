@@ -26,7 +26,7 @@ const USERS = [
     nacionalidade: "Brasileiro",
     cidade: "Los Santos",
     telefone: "111-111",
-    coords: "9390.34, -5884.06, 140.53"
+    coords: "9390.34, -5884.06, 140.53",
     foto: "https://i.pravatar.cc/300?img=40", // <-- vírgula corrigida
 
     redesSociais: [
