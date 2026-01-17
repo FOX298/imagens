@@ -4,7 +4,6 @@ const USERS = [
     status:"1",
     ddn:"01/01/1999",
     foto:"https://i.pravatar.cc/150?img=1",
-    emails:[{tipo:"Pessoal",valor:"joao@gmail.com"}],
     relacoes:[{tipo:"Amigo",nome:"Alexandre Oliveira"}],
     midias:[{tipo:"img",src:"https://i.pravatar.cc/150?img=5"}]
   },
@@ -23,17 +22,8 @@ const USERS = [
     sexo: "Masculino",
     nacionalidade: "Brasileiro",
     cidade: "Los Santos",
-    foto: "https://i.pravatar.cc/300?img=40",
-
-    telefones: [
-      { tipo: "Pessoal", numero: "(11) 99999-8888" },
-      { tipo: "Trabalho", numero: "(11) 97777-5555" }
-    ],
-
-    emails: [
-      { tipo: "Pessoal", valor: "alexandre@gmail.com" },
-      { tipo: "Trabalho", valor: "alex.oliveira@rpserver.com" }
-    ],
+    telefone: "111-111",
+    foto: "https://i.pravatar.cc/300?img=40"
 
     redesSociais: [
       { tipo: "Instagram", nome: "@alex.rp", url: "https://instagram.com" },
