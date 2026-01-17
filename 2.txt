@@ -1,19 +1,19 @@
 const USERS = [
   {
-    nome:"João Silva",
-    status:"1",
-    ddn:"01/01/1999",
-    foto:"https://i.pravatar.cc/150?img=1",
-    relacoes:[{tipo:"Amigo",nome:"Alexandre Oliveira"}],
-    midias:[{tipo:"img",src:"https://i.pravatar.cc/150?img=5"}]
+    nome: "João Silva",
+    status: "1",
+    ddn: "01/01/1999",
+    foto: "https://i.pravatar.cc/150?img=1",
+    relacoes: [{ tipo: "Amigo", nome: "Alexandre Oliveira" }],
+    midias: [{ tipo: "img", src: "https://i.pravatar.cc/150?img=5" }]
   },
   {
-    nome:"Fox",
-    status:"2",
-    ddn:"01/01/1999",
-    relacoes:[{tipo:"Amigo",nome:"João Silva"}],
-    midias:[{tipo:"video",src:"https://www.w3schools.com/html/mov_bbb.mp4"}],
-    foto:"https://i.pravatar.cc/150?img=2"
+    nome: "Fox",
+    status: "2",
+    ddn: "01/01/1999",
+    foto: "https://i.pravatar.cc/150?img=2",
+    relacoes: [{ tipo: "Amigo", nome: "João Silva" }],
+    midias: [{ tipo: "video", src: "https://www.w3schools.com/html/mov_bbb.mp4" }]
   },
   {
     nome: "Alexandre Oliveira",
@@ -23,7 +23,7 @@ const USERS = [
     nacionalidade: "Brasileiro",
     cidade: "Los Santos",
     telefone: "111-111",
-    foto: "https://i.pravatar.cc/300?img=40"
+    foto: "https://i.pravatar.cc/300?img=40", // <-- vírgula corrigida
 
     redesSociais: [
       { tipo: "Instagram", nome: "@alex.rp", url: "https://instagram.com" },
@@ -62,4 +62,4 @@ const USERS = [
       { tipo: "video", src: "https://www.w3schools.com/html/mov_bbb.mp4" }
     ]
   }
-]; 
+];
