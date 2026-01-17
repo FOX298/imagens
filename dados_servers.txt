@@ -1,0 +1,74 @@
+// Server data file - Host this on GitHub
+// This file should be named "servers.js" or similar and hosted on your GitHub repo
+
+// Server data structure
+const SERVERS = [
+  {
+    id:"1234",
+    nome:"nx",
+    status:"Ativo",
+    assinado:"01/01/1999 10:56:43",
+    utimo_pagamento:"01/01/1999 10:56:43",
+    expira:"01/01/1999 10:56:43",
+    foto:"https://i.pravatar.cc/150?img=1",
+    cargos_perm:[{id:"1234",nome:"dono",perms:"1"}], // 1=users 2=cars 3=items 9=config
+    motivo: "" // empty for active servers
+  },
+  {
+    id:"5678",
+    nome:"server2",
+    status:"destivado",
+    motivo:"falta de pagamento",
+    assinado:"01/01/1999 10:56:43",
+    utimo_pagamento:"01/01/1999 10:56:43",
+    expira:"01/01/1999 10:56:43",
+    foto:"https://i.pravatar.cc/150?img=2",
+    cargos_perm:[{id:"5678",nome:"admin",perms:"123"}],
+  },
+  {
+    id:"9012",
+    nome:"server3",
+    status:"Ativo",
+    assinado:"15/03/2024 08:30:00",
+    utimo_pagamento:"15/03/2024 08:30:00",
+    expira:"15/04/2024 08:30:00",
+    foto:"https://i.pravatar.cc/150?img=3",
+    cargos_perm:[
+      {id:"9012",nome:"dono",perms:"1239"},
+      {id:"9013",nome:"moderador",perms:"12"}
+    ],
+    motivo: ""
+  }
+];
+
+// Permission mapping
+const PERMISSIONS = {
+  "1": "Users",
+  "2": "Cars", 
+  "3": "Items",
+  "9": "Config"
+};
+
+// Helper functions
+function getServerById(id) {
+  return SERVERS.find(server => server.id === id);
+}
+
+function getServersByStatus(status) {
+  return SERVERS.filter(server => server.status === status);
+}
+
+function getUserPermissions(serverId, userId) {
+  const server = getServerById(serverId);
+  if (!server) return [];
+  
+  const userRole = server.cargos_perm.find(role => role.id === userId);
+  if (!userRole) return [];
+  
+  return userRole.perms.split('').map(p => PERMISSIONS[p]).filter(Boolean);
+}
+
+// Export for use in other files
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { SERVERS, PERMISSIONS, getServerById, getServersByStatus, getUserPermissions };
+}
