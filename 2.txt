@@ -1,1 +1,75 @@
+const USERS = [
+  {
+    nome:"João Silva",
+    status:"1",
+    ddn:"01/01/1999",
+    foto:"https://i.pravatar.cc/150?img=1",
+    emails:[{tipo:"Pessoal",valor:"joao@gmail.com"}],
+    relacoes:[{tipo:"Amigo",nome:"Alexandre Oliveira"}],
+    midias:[{tipo:"img",src:"https://i.pravatar.cc/150?img=5"}]
+  },
+  {
+    nome:"Fox",
+    status:"2",
+    ddn:"01/01/1999",
+    relacoes:[{tipo:"Amigo",nome:"João Silva"}],
+    midias:[{tipo:"video",src:"https://www.w3schools.com/html/mov_bbb.mp4"}],
+    foto:"https://i.pravatar.cc/150?img=2"
+  },
+  {
+    nome: "Alexandre Oliveira",
+    status: "3",
+    ddn: "12/05/1995",
+    sexo: "Masculino",
+    nacionalidade: "Brasileiro",
+    cidade: "Los Santos",
+    foto: "https://i.pravatar.cc/300?img=40",
 
+    telefones: [
+      { tipo: "Pessoal", numero: "(11) 99999-8888" },
+      { tipo: "Trabalho", numero: "(11) 97777-5555" }
+    ],
+
+    emails: [
+      { tipo: "Pessoal", valor: "alexandre@gmail.com" },
+      { tipo: "Trabalho", valor: "alex.oliveira@rpserver.com" }
+    ],
+
+    redesSociais: [
+      { tipo: "Instagram", nome: "@alex.rp", url: "https://instagram.com" },
+      { tipo: "Twitter", nome: "@alex_rp", url: "https://twitter.com" },
+      { tipo: "Discord", nome: "Alex#1234", url: "" }
+    ],
+
+    relacoes: [
+      { tipo: "Amigo", nome: "João Silva" },
+      { tipo: "Aliado", nome: "Fox" },
+      { tipo: "Rival", nome: "Carlos Mendes" },
+      { tipo: "Irmão", nome: "Lucas Oliveira" }
+    ],
+
+    empregos: [
+      { cargo: "Mecânico", empresa: "Bennys", status: "Ativo" },
+      { cargo: "Traficante", empresa: "Nexus", status: "Ex-funcionário" },
+      { cargo: "Motorista", empresa: "Uber LS", status: "Ativo" }
+    ],
+
+    veiculos: [
+      { modelo: "Nissan GTR", placa: "NEX-777", status: "Legal" },
+      { modelo: "BMW X6", placa: "FOX-666", status: "Clonado" },
+      { modelo: "Dodge Charger", placa: "ALX-999", status: "Legal" }
+    ],
+
+    propriedades: [
+      { tipo: "Casa", local: "Vinewood Hills" },
+      { tipo: "Apartamento", local: "Downtown LS" },
+      { tipo: "Galpão", local: "Porto de LS" }
+    ],
+
+    midias: [
+      { tipo: "img", src: "https://i.pravatar.cc/300?img=41" },
+      { tipo: "img", src: "https://github.com/FOX298/imagens/blob/main/caddy.png?raw=true" },
+      { tipo: "video", src: "https://www.w3schools.com/html/mov_bbb.mp4" }
+    ]
+  }
+]; 
