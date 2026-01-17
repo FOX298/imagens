@@ -1,6 +1,7 @@
 const USERS = [
   {
     nome: "João Silva",
+    id: "1",
     status: "1",
     ddn: "01/01/1999",
     foto: "https://i.pravatar.cc/150?img=1",
@@ -9,6 +10,7 @@ const USERS = [
   },
   {
     nome: "Fox",
+    id: "23524",
     status: "2",
     ddn: "01/01/1999",
     foto: "https://i.pravatar.cc/150?img=2",
@@ -17,6 +19,7 @@ const USERS = [
   },
   {
     nome: "Alexandre Oliveira",
+    id: "3414",
     status: "3",
     ddn: "12/05/1995",
     sexo: "Masculino",
