@@ -1,29 +1,14 @@
-const servers = [
+const SERVERS = [
   {
-    id: "1234",
-    nome: "NX RP",
-    status: "ativo",
-    assinado: "01/01/1999 10:56:43",
-    ultimo_pagamento: "01/01/1999 10:56:43",
-    expira: "01/02/1999 10:56:43",
-    foto: "https://i.pravatar.cc/150?img=1",
-    cargos_perm: [
-      {
-        id: "1",
-        nome: "Dono",
-        perms: [1,2,3,9]
-      }
-    ]
+    nome: "Nexus RP",
+    status: "online",
+    players: 128,
+    maxPlayers: 200
   },
   {
-    id: "5678",
-    nome: "NX RP 2",
-    status: "desativado",
-    motivo: "Falta de pagamento",
-    assinado: "01/01/1999 10:56:43",
-    ultimo_pagamento: "01/01/1999 10:56:43",
-    expira: "01/02/1999 10:56:43",
-    foto: "https://i.pravatar.cc/150?img=2",
-    cargos_perm: []
+    nome: "Cidade Alta",
+    status: "offline",
+    players: 0,
+    maxPlayers: 200
   }
 ];
