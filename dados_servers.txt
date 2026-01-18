@@ -1,11 +1,11 @@
-// Server data file - Host this on GitHub
-// This file should be named "servers.js" or similar and hosted on your GitHub repo
+// Server data file - Save this as "dados_servers.txt" in your GitHub repo
+// This file should be hosted at: https://github.com/FOX298/imagens/dados_servers.txt
 
 // Server data structure
 const SERVERS = [
   {
     id:"1234",
-    nome:"nx2",
+    nome:"nx",
     status:"Ativo",
     assinado:"01/01/1999 10:56:43",
     utimo_pagamento:"01/01/1999 10:56:43",
