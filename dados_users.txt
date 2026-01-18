@@ -49,7 +49,10 @@ const USERS = [
     ],
 
     veiculos: [
+      { modelo: "BMW X6", placa: "FOX-666", status: "Clonado" },
+      { modelo: "BMW X6", placa: "FOX-666", status: "Clonado" },
       { modelo: "Nissan GTR", placa: "NEX-777", status: "Legal" },
+      { modelo: "BMW X6", placa: "FOX-666", status: "Clonado" },
       { modelo: "BMW X6", placa: "FOX-666", status: "Clonado" },
       { modelo: "Dodge Charger", placa: "ALX-999", status: "Legal" }
     ],
