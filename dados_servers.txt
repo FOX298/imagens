@@ -3,7 +3,7 @@
     "id": "1",
     "nome": "Nexus RP",
     "donos": [
-      "775922534189105164"
+      "1386774226614353931"
     ],
     "cargos": {
       "adm": ["users", "setstaff", "manage_server", "view_finances", "manage_bans"],
@@ -13,7 +13,7 @@
       "eventos": ["create_events", "manage_events", "broadcast_messages"]
     },
     "staff": {
-      "775922534189105164": "adm",
+      "1386774226614353931": "adm",
       "1386774226614353931": "mod",
       "876543210987654321": "suporte",
       "112233445566778899": "builder"
