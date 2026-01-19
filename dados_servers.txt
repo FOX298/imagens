@@ -2,10 +2,9 @@
   {
     "id": "1",
     "nome": "Nexus RP",
-    "imgcars": "https://github.com/seu-repo/nexusrp/carros/",
-    "imgitems": "https://github.com/seu-repo/nexusrp/itens/",
-    "donos": [
-    ],
+    "imgcars": "https://github.com/FOX298/imagens/carros/",
+    "imgitems": "https://github.com/FOX298/imagens/itens/",
+    "donos": [],
     "cargos": {
       "adm": ["users", "setstaff", "manage_server", "view_logs", "view_cars"],
       "mod": ["users", "warn_users", "view_logs"],
@@ -25,7 +24,7 @@
       },
       {
         "spawn": "sultan",
-        "nome": "Sultan",
+        "nome": "Sultan", 
         "tipo": "sedan"
       }
     ],
@@ -43,8 +42,8 @@
   {
     "id": "1456098663381074013",
     "nome": "Alpha RP",
-    "imgcars": "https://github.com/seu-repo/alpharp/carros/",
-    "imgitems": "https://github.com/seu-repo/alpharp/itens/",
+    "imgcars": "https://github.com/FOX298/imagens/carros/",
+    "imgitems": "https://github.com/FOX298/imagens/itens/",
     "donos": [
       "1386774226614353931"
     ],
