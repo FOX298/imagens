@@ -2,6 +2,8 @@
   {
     "id": "1",
     "nome": "Nexus RP",
+    "imgcars": "https://github.com/seu-repo/nexusrp/carros/",
+    "imgitems": "https://github.com/seu-repo/nexusrp/itens/",
     "donos": [
       "775922534189105164"
     ],
@@ -15,11 +17,35 @@
     },
     "roles_perm": [
       "775922534189105164"
+    ],
+    "cars": [
+      {
+        "spawn": "adder",
+        "nome": "Adder",
+        "tipo": "esportivo"
+      },
+      {
+        "spawn": "sultan",
+        "nome": "Sultan",
+        "tipo": "sedan"
+      }
+    ],
+    "items": [
+      {
+        "spawn": "bandage",
+        "nome": "Bandagem"
+      },
+      {
+        "spawn": "repairkit",
+        "nome": "Kit de Reparo"
+      }
     ]
   },
   {
     "id": "1456098663381074013",
     "nome": "Alpha RP",
+    "imgcars": "https://github.com/seu-repo/alpharp/carros/",
+    "imgitems": "https://github.com/seu-repo/alpharp/itens/",
     "donos": [
       "1386774226614353931"
     ],
@@ -33,6 +59,19 @@
     },
     "roles_perm": [
       "1456098778820903157"
+    ],
+    "cars": [
+      {
+        "spawn": "t20",
+        "nome": "T20",
+        "tipo": "super"
+      }
+    ],
+    "items": [
+      {
+        "spawn": "water",
+        "nome": "Água"
+      }
     ]
   }
 ]
