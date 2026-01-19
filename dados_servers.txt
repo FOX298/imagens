@@ -48,7 +48,7 @@
       "1386774226614353931"
     ],
     "cargos": {
-      "adm": ["users", "setstaff", "manage_server", "view_logs", "view_cars"],
+      "adm": ["users", "setstaff", "manage_server", "view_logs", "view_cars","help_users","view_items"],
       "mod": ["users", "warn_users", "view_logs"],
       "suporte": ["users", "help_users"]
     },
