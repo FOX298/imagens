@@ -1,28 +1,47 @@
-const SERVERS = [
+[
   {
-    id: "1",
-    nome: "Nexus RP",
-    donos: [
+    "id": "1",
+    "nome": "Nexus RP",
+    "donos": [
       "775922534189105164"
     ],
-    staff: [
-      "775922534189105164"
-    ],
-    roles_perm: [
-      "775922534189105164"
+    "cargos": {
+      "adm": ["users", "setstaff", "manage_server", "view_finances", "manage_bans"],
+      "mod": ["users", "warn_users", "view_logs", "mute_users", "kick_users"],
+      "suporte": ["users", "help_users", "view_tickets", "respond_tickets"],
+      "builder": ["manage_maps", "create_objects", "edit_interiors"],
+      "eventos": ["create_events", "manage_events", "broadcast_messages"]
+    },
+    "staff": {
+      "775922534189105164": "adm",
+      "1386774226614353931": "mod",
+      "876543210987654321": "suporte",
+      "112233445566778899": "builder"
+    },
+    "roles_perm": [
+      "775922534189105164",
+      "1456098778820903157"
     ]
   },
   {
-    id: "1456098663381074013",
-    nome: "Alpha RP",
-    donos: [
-      "1386774226614353931"
+    "id": "2",
+    "nome": "Alpha RP",
+    "donos": [
+      "987654321098765432"
     ],
-    staff: [
-      "1386774226614353931",
-    ],
-    roles_perm: [
-      "1456098778820903157"
+    "cargos": {
+      "adm": ["users", "setstaff", "manage_server", "view_finances"],
+      "mod": ["users", "warn_users", "view_logs"],
+      "suporte": ["users", "help_users"],
+      "vip_manager": ["manage_vips", "create_packages", "handle_payments"]
+    },
+    "staff": {
+      "987654321098765432": "adm",
+      "556677889900112233": "mod",
+      "445566778899001122": "vip_manager"
+    },
+    "roles_perm": [
+      "987654321098765432"
     ]
   }
-];
+]
