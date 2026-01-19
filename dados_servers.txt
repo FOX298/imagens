@@ -11,7 +11,7 @@
       "suporte": ["users", "help_users"]
     },
     "staff": {
-      "775922534189105164": "suporte"
+      "1": "suporte"
     },
     "roles_perm": [
       "775922534189105164"
