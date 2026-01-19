@@ -5,7 +5,7 @@
     "imgcars": "https://github.com/seu-repo/nexusrp/carros/",
     "imgitems": "https://github.com/seu-repo/nexusrp/itens/",
     "donos": [
-      "1456098663381074013"
+      "775922534189105164"
     ],
     "cargos": {
       "adm": ["users", "setstaff", "manage_server", "view_logs"],
