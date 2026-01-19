@@ -3,7 +3,7 @@
     "id": "1",
     "nome": "Nexus RP",
     "donos": [
-      "1386774226614353931"
+      "775922534189105164"
     ],
     "cargos": {
       "adm": ["users", "setstaff", "manage_server", "view_logs"],
