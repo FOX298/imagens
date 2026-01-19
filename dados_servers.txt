@@ -1,14 +1,25 @@
 const SERVERS = [
   {
+    id: "1",
     nome: "Nexus RP",
-    status: "online",
-    players: 128,
-    maxPlayers: 200
+    donos: [
+      "775922534189105164", // seu discord id
+      "123456789000000000"
+    ]
+    staff: [
+      "775922534189105164", // seu discord id
+      "123456789000000000"
+    ]
   },
   {
-    nome: "Cidade Alta",
-    status: "offline",
-    players: 0,
-    maxPlayers: 200
+    id: "2",
+    nome: "Alpha RP",
+    donos: [
+      "775922534189105164", // seu discord id
+      "123456789000000000"
+    ]
+    staff: [
+      "123456789000000000"
+    ]
   }
 ];
