@@ -64,6 +64,11 @@
         "spawn": "t20",
         "nome": "T20",
         "tipo": "super"
+      },
+      {
+        "spawn": "t20",
+        "nome": "T20",
+        "tipo": "super"
       }
     ],
     "items": [
